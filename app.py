@@ -34,6 +34,8 @@ if st.session_state.stage == "upload":
         content.append({"type": "text", "text": f"<data>\n\n{data}\n\n</data>"})
         content.append({"type": "text", "text": f"Sample Description: {description}\n"})
         
+        #cache everything up to this point, since we add this to the next API call
+        content[-1]["cache_control"] = {"type": "ephemeral"}
         with st.spinner("Analyzing..."):
             st.session_state.userInfo = content #save the prompt so we can feed it back to claude. context is lost between API calls
             st.session_state.questions = askStep(content) #claude's response is stored here. should be a list of dictionaries, where each dictionary is a quesition
@@ -49,7 +51,7 @@ elif st.session_state.stage == "questions":
     with st.form("answers"):
         #iterate through all questions
         for q in st.session_state.questions:
-            q["value"] = st.text_input(f"{q['name']} ({q['symbol']}, {q['units']})", help=q["why_needed"], placeholder="unknown")
+            q["value"] = st.text_input(f"{q['name']} ({q['symbol_latex']}, {q['units']})", help=q["why_needed"], placeholder="unknown")
         
         submitted = st.form_submit_button("Next")
     
