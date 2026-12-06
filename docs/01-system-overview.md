@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The **Automatic Derivation of Best-Fitting Parameters for Understanding Nanoparticle Morphology** senior design project investigates how to estimate physically meaningful properties of **vesicles** from small-angle X-ray scattering (SAXS) measurements. The intended molecular outputs are area per lipid, hydrocarbon length, hydrocarbon volume, headgroup hydration, and molecular packing parameter. The research team's broader objective is to incorporate physical constraints into parameter fitting so that a numerically close match to the data is also physically plausible.
+The **Automatic Derivation of Best-Fitting Parameters for Understanding Nanoparticle Morphology** senior design project investigates how to estimate physically meaningful properties of **vesicles** from small-angle X-ray scattering (SAXS) measurements. The intended molecular outputs are area per lipid, hydrocarbon length, hydrocarbon volume, headgroup hydration, and molecular packing parameter. The broader objective set by [Dr. Mu-Ping Nieh](https://materials-science.institute.uconn.edu/person/mu-ping-nieh/)'s research team is to incorporate physical constraints into parameter fitting so that a numerically close match to the data is also physically plausible.
 
 This document describes the current rendition of **five_shell_fit.py** and **vesicle.py**, not the completed molecular-property extraction system. Teammate Brendan Lynch is separately developing an LLM-based literature-to-constraint generator; integration of generated constraints into fitting remains future work.
 
