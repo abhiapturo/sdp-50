@@ -5,7 +5,7 @@
 The five-shell vesicle model includes two hard thickness constraints specified by the research team. Shells 1 and 5 must have equal thickness, as must shells 2 and 4. Shell 3, at the center of the membrane, retains an independent thickness:
 
 $$
-t_1=t_5,\qquad t_2=t_4,\qquad t_3\text{ is independent}.
+t_1=t_5,\qquad t_2=t_4,\qquad t_3\text{ is independent}
 $$
 
 These equalities reduce the number of free thickness parameters while preserving a symmetric *thickness profile* across the membrane. They do not require equal shell volumes or equal scattering length densities (SLDs). Outer shells have larger radii and therefore generally larger volumes even when their thicknesses match corresponding inner shells.
