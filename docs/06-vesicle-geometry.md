@@ -21,7 +21,7 @@ The `calculate_radii()` function uses cumulative addition to return six radii: t
 The `sphere_volume()` and `shell_volume()` functions calculate the volume enclosed between consecutive radii:
 
 $$
-V_i = \frac{4\pi}{3}\left(R_i^3-R_{i-1}^3\right).
+V_i = \frac{4\pi}{3}\left(R_i^3-R_{i-1}^3\right)
 $$
 
 `calculate_shell_volumes()` applies this equation to all five shells. Surface areas are calculated using $A(R)=4\pi R^2$. The `calculate_shell_areas()` function returns both the inner and outer surface area of each shell; neighboring shells share the same boundary area.
@@ -42,13 +42,13 @@ Even when two shells have equal thickness, they need not have equal volume. For 
 `validate_symmetry()` checks the research team's required thickness ties, $t_1=t_5$ and $t_2=t_4$, using a floating-point tolerance. `validate_volume()` compares the sum of the five calculated shell volumes against the total volume between the core radius and outer membrane radius:
 
 $$
-\sum_{i=1}^{5}V_i = \frac{4\pi}{3}\left(R_5^3-R_0^3\right).
+\sum_{i=1}^{5}V_i = \frac{4\pi}{3}\left(R_5^3-R_0^3\right)
 $$
 
 The `analyze_vesicle()` function also checks that the core radius and all five thicknesses are positive and finite before reporting the geometry. For the recorded fit, the terminal output showed **Overall symmetry: PASS**, **Volume accounting: PASS**, and **Overall geometry validation: PASS**. The fitting script raises an error if its post-fit symmetry or volume-accounting checks fail.
 
 ## Scope and Limitations
 
-The volume check is a **geometric identity**: it confirms that the computed shell volumes consistently partition the modeled spherical membrane. It does **not** establish molecular volume conservation or show that headgroups, hydrocarbon chains, and water occupy the appropriate regions. In the proposed physical interpretation, hydration water is associated with the hydrophilic headgroup shells rather than the hydrophobic chain region, but `vesicle.py` currently does not calculate those composition fractions.
+The volume check is a geometric identity: it confirms that the computed shell volumes consistently partition the modeled spherical membrane. It does not establish molecular volume conservation or show that headgroups, hydrocarbon chains, and water occupy the appropriate regions. In the proposed physical interpretation, hydration water is associated with the hydrophilic headgroup shells rather than the hydrophobic chain region, but `vesicle.py` currently does not calculate those composition fractions.
 
 Future constraint modules can reuse the radii, volumes, and surface areas calculated here while separately checking research-team-approved equations for molecular occupancy, leaflet area, and other physical properties.
