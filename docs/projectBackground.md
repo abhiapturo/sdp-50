@@ -11,5 +11,6 @@ Our project intends to find best fitting modeling parameters given SAXS data of 
 
 It is important to note a key adjustment out project makes- the user does not provide constraints in our program, they must be derived automatically. Thus, majority of our work focuses on this step. If usable constraints cannot be reliably derived, our project must adopt a different architecture.
 
-References
+References:
+
 [1] NIST Center for Neutron Research, “SasView Model Functions,” SasView 3.0.0 documentation. Accessed: Dec. 06, 2026. [Online]. Available: https://www.sasview.org/docs/old_docs/3.0.0/user/models/model_functions.html
