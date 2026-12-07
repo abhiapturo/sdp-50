@@ -15,4 +15,4 @@ It is important to note a key adjustment out project makes- the user does not pr
 
 References:
 
-[1] NIST Center for Neutron Research, “SasView Model Functions,” SasView 3.0.0 documentation. Accessed: Dec. 06, 2026. [Online]. Available: https://www.sasview.org/docs/old_docs/3.0.0/user/models/model_functions.html
+[1] A. AhmadiTeshnizi, W. Gao, and M. Udell, “OptiMUS: Scalable Optimization Modeling With (MI)LP Solvers and Large Language Models,” Feb. 15, 2024. Accessed: Dec. 07, 2026. [Online]. Available: https://arxiv.org/abs/2402.10172v1
