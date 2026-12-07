@@ -3,11 +3,13 @@ Nanoparticle research is crucial to the advancement of material science, chemica
 An important aspect of these parameters is identifying the domain in which they can exist, depicted by self-consistency constraints. These constraints describe aspects of the lipid sample, telling us what exactly must be true for the sample to be possible. For example, the law of conservation of area tells us that there cannot be any gaps between lipids within a bilayer vesicle. Thus, all equations used to describe the system (packing parameter, thickness, etc) are now constrained by conservation of area and are evaluated as such. Any values that produce an output that isn’t aligned with this constraint are now known to be incorrect. This idea is repeatedly applied for many additional constraints, ultimately limiting the domain in which plausible values exists. Thus, the more relevant self-consistency constraints we can find, the more accurate our bounds are, leading to more precise parameter values.
 
 Our project intends to find best fitting modeling parameters given SAXS data of lipid congregations by adapting the OptiMUS architecture- an LLM pipeline specializing in mixed linear optimization problems, developed by Stanford University’s Department of Management Science and Engineering. A general overview of OptiMUS is given below [1]:
+
     -	A user first prompts OptiMUS with a description of their problem, including constraints
     -	Preprocessing step: LLM calls then derive the objective and clauses from the user’s prompt, and ultimately returns a formatted data structure consisting of mathematical equations that find optimal values for variables highlighted in the user’s prompt.
     -	Formulation step: OptiMUS turns these equations into code using an LLM call.
     -	Evaluation step: The returned code is then executed locally, where the outputted values are then tested strenuously. The values are compared to the original constraints and tested for plausibility given the description of the problem.
     -	A “manager” agent is running throughout the entire process, checking for errors. Any stages of the pipeline with areas of weakness are highlighted and retriggered until desirable results are produced.
+
 
 It is important to note a key adjustment out project makes- the user does not provide constraints in our program, they must be derived automatically. Thus, majority of our work focuses on this step. If usable constraints cannot be reliably derived, our project must adopt a different architecture.
 
