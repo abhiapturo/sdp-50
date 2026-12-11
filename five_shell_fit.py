@@ -182,3 +182,19 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+{
+    "constraint_id": "VC001",
+    "equation_id": "hydrocarbon_volume",
+    "region": "hydrophobic",
+    "parameters": [
+        "R_i", "R_f",
+        "N_i", "N_o", "v_T"
+    ],
+    "water_fraction": 0,
+    "units": "angstrom^3",
+    "source": null,
+}
+
+
